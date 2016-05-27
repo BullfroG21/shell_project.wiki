@@ -14,5 +14,5 @@ Show every dir or file of the current dir.
     char * arguments;`
 * Implement double ended queue for history
  
-Make it possible to switch between the history action in order to press buttons
+  Make it possible to switch between the history action in order to press buttons
 * general usefull comenting of the code
