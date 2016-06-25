@@ -14,6 +14,7 @@ Welcome to the shell_project wiki!
     char * action;
     char * arguments;`
 * Implement **double ended queue for history**
+* exporting functions in several source files
  
    Make it possible to switch between the history action in order to press buttons
 * general usefull **comenting** of the code
