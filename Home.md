@@ -2,7 +2,7 @@ Welcome to the shell_project wiki!
 
 # TO DO's
 ## Functionality:
-* **ls**
+* **ls** <img src="https://pixabay.com/static/uploads/photo/2012/04/16/12/28/mark-35780_960_720.png" width="20"/>
 
    Show every dir or file of the current dir.
 
