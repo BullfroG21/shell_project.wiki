@@ -19,5 +19,5 @@ Welcome to the shell_project wiki!
 * general usefull **comenting** of the code
 
 * **forking** of after entering a command, to improve the safety of the bash 
-<img src="https://pixabay.com/static/uploads/photo/2012/04/16/12/28/mark-35780_960_720.png"style="width: 200px;"/>
+<img src="https://pixabay.com/static/uploads/photo/2012/04/16/12/28/mark-35780_960_720.png"style="width: 20px;"/>
 
