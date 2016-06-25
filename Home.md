@@ -18,5 +18,5 @@ Welcome to the shell_project wiki!
    Make it possible to switch between the history action in order to press buttons
 * general usefull **comenting** of the code
 
-* **forking** of after entering a command, to improve the safety of the bash ![](https://pixabay.com/static/uploads/photo/2012/04/16/12/28/mark-35780_960_720.png)
+* **forking** of after entering a command, to improve the safety of the bash ![](https://pixabay.com/static/uploads/photo/2012/04/16/12/28/mark-35780_960_720.png =20x20)
 
